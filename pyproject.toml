@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-welfare-studio"
+version = "1.0.0"
+description = "Demand elasticity, market concentration, welfare, trade gravity and input-output analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "S M Nazmuz Sakib", email = "sakibpedia@gmail.com"}]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Economics",
+]
+
+[project.scripts]
+market-welfare-studio = "market_welfare_studio.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["market_welfare_studio"]

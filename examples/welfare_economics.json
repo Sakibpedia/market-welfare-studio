@@ -1,0 +1,6 @@
+{
+  "demand_intercept": 100,
+  "demand_slope": 2,
+  "supply_slope": 1,
+  "tax": 10
+}

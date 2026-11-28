@@ -1,0 +1,12 @@
+{
+  "technical_coefficients": {
+    "a11": 0.2,
+    "a12": 0.3,
+    "a21": 0.1,
+    "a22": 0.2
+  },
+  "final_demand": [
+    100,
+    80
+  ]
+}

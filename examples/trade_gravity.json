@@ -1,0 +1,28 @@
+{
+  "flows": [
+    {
+      "income_i": 1000,
+      "income_j": 800,
+      "distance": 100,
+      "trade": 50
+    },
+    {
+      "income_i": 1200,
+      "income_j": 900,
+      "distance": 200,
+      "trade": 40
+    },
+    {
+      "income_i": 1400,
+      "income_j": 1000,
+      "distance": 300,
+      "trade": 35
+    },
+    {
+      "income_i": 1600,
+      "income_j": 1100,
+      "distance": 400,
+      "trade": 30
+    }
+  ]
+}
